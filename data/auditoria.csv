@@ -199,3 +199,6 @@ timestamp,usuario,rol,alcance_tipo,alcance_valor,tipo_evento,detalle
 2026-12-07T07:50:16,SADMIN,super_admin,red,,pagina_visitada,Datos
 2026-12-07T07:50:20,SADMIN,super_admin,red,,pagina_visitada,Avisos
 2026-12-07T07:50:25,SADMIN,super_admin,red,,pagina_visitada,Reglas legales
+2026-12-07T07:51:08,SADMIN,super_admin,red,,sesion_iniciada,
+2026-12-07T07:51:08,SADMIN,super_admin,red,,pagina_visitada,Resumen
+2026-12-07T07:51:11,SADMIN,super_admin,red,,pagina_visitada,Usuarios
