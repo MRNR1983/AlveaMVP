@@ -252,3 +252,6 @@ timestamp,usuario,rol,alcance_tipo,alcance_valor,tipo_evento,detalle
 2026-12-07T08:01:16,SADMIN,super_admin,red,,sesion_iniciada,
 2026-12-07T08:01:16,SADMIN,super_admin,red,,pagina_visitada,Resumen
 2026-12-07T08:01:19,SADMIN,super_admin,red,,pagina_visitada,Usuarios
+2026-12-07T08:01:30,SADMIN,super_admin,tienda,T001,cuenta_desactivada,Man001 por SADMIN
+2026-12-07T08:01:33,SADMIN,super_admin,red,,sesion_iniciada,
+2026-12-07T08:01:33,SADMIN,super_admin,red,,pagina_visitada,Resumen
